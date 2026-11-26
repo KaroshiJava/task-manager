@@ -1,8 +1,8 @@
 export default function Home() {
   return (
-    <main>
-      <h1>Привет, Node.js!</h1>
-    </main>
+    <div>
+      <h1 className="text-3xl font-bold">Привет, Next.js!</h1>
+    </div>
     
   );
 }
